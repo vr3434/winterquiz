@@ -1,0 +1,2114 @@
+{
+ "вопрос1": [
+  {
+   "type": "FRAME",
+   "name": "вопрос1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "e07c9aa7656ae11ddb28833c33eb13fa57bfe42c",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    935,
+    526
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Конечно, что мне будет?",
+   "img": null,
+   "chars": "Конечно, что мне будет?",
+   "fontSize": 28,
+   "size": [
+    319,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    0,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли кататься на велосипеде по ледяным дорогам?",
+   "img": null,
+   "chars": "Можно ли кататься на велосипеде по ледяным дорогам?",
+   "fontSize": 28,
+   "size": [
+    746,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": ">",
+   "img": null,
+   "chars": ">",
+   "fontSize": 46,
+   "size": [
+    20,
+    55
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": ">",
+   "img": null,
+   "chars": ">",
+   "fontSize": 46,
+   "size": [
+    20,
+    55
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "ответ1": [
+  {
+   "type": "FRAME",
+   "name": "ответ1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Конечно, что мне будет?",
+   "img": null,
+   "chars": "Конечно, что мне будет?",
+   "fontSize": 28,
+   "size": [
+    319,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    300,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли кататься на велосипеде по ледяным дорогам?",
+   "img": null,
+   "chars": "Можно ли кататься на велосипеде по ледяным дорогам?",
+   "fontSize": 28,
+   "size": [
+    746,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "0fec61f57cc6d28f5582ae0b77518830e446ee77",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    935,
+    526
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Неправильно!: вы можете упасть и получить травму.",
+   "img": null,
+   "chars": "Неправильно!: вы можете упасть\nи получить травму.",
+   "fontSize": 35,
+   "size": [
+    693,
+    84
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    189,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Далее",
+   "fontSize": 22,
+   "size": [
+    69,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "вопрос2": [
+  {
+   "type": "FRAME",
+   "name": "вопрос2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "971305959c85f066593649a011d57b8f5abe7584",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    935,
+    526
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Ну, я фигурным катанием как бы занимался",
+   "img": null,
+   "chars": "Ну, я фигурным катанием как бы занимался",
+   "fontSize": 28,
+   "size": [
+    568,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    0,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "На улице образовался лёд. Можно ли кататься по нему в обычных ботинках?",
+   "img": null,
+   "chars": "На улице образовался лёд. Можно ли кататься по нему в обычных ботинках?",
+   "fontSize": 28,
+   "size": [
+    815,
+    66
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "вопрос3": [
+  {
+   "type": "FRAME",
+   "name": "вопрос3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "5fa6215d21383bb885ddc66bb05a87694ca522a5",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    1200,
+    676
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Только если службы разрешили это определенное место",
+   "img": null,
+   "chars": "Только если службы разрешили это определенное место",
+   "fontSize": 28,
+   "size": [
+    754,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    0,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли кататься на коньках по замёрзшему озеру в лесу?",
+   "img": null,
+   "chars": "Можно ли кататься на коньках по замёрзшему озеру в лесу?",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "вопрос4": [
+  {
+   "type": "FRAME",
+   "name": "вопрос4",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "f86f879812ecec3c3a12c48d02610bf8082603a2",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    944,
+    532
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Прикольно, ха-ха!",
+   "img": null,
+   "chars": "Прикольно, ха-ха!",
+   "fontSize": 28,
+   "size": [
+    233,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    0,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли прицепить ледянку к машине, чтобы прокатиться с ветерком по заснеженной дороге?",
+   "img": null,
+   "chars": "Можно ли прицепить ледянку к машине, чтобы прокатиться с ветерком по заснеженной дороге?",
+   "fontSize": 28,
+   "size": [
+    815,
+    66
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "вопрос5": [
+  {
+   "type": "FRAME",
+   "name": "вопрос5",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "f583764203a38efe79b72e0b4d5c7c340c803079",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    944,
+    532
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Да я быстрый и маленький, мало вешу",
+   "img": null,
+   "chars": "Да я быстрый и маленький, мало вешу",
+   "fontSize": 28,
+   "size": [
+    500,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    0,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли выйти на первый тонкий лёд на речке?",
+   "img": null,
+   "chars": "Можно ли выйти на первый тонкий лёд на речке?",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "ответ2": [
+  {
+   "type": "FRAME",
+   "name": "ответ2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Ну, я фигурным катанием как бы занимался",
+   "img": null,
+   "chars": "Ну, я фигурным катанием как бы занимался",
+   "fontSize": 28,
+   "size": [
+    568,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    574,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "На улице образовался лёд. Можно ли кататься по нему в обычных ботинках?",
+   "img": null,
+   "chars": "На улице образовался лёд. Можно ли кататься по нему в обычных ботинках?",
+   "fontSize": 28,
+   "size": [
+    815,
+    66
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "ca00c981151750b53ebd65a8c2d042817928aedf",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    935,
+    526
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильно!: вы можете упасть и получить травму.",
+   "img": null,
+   "chars": "Правильно!: вы можете упасть\nи получить травму.",
+   "fontSize": 35,
+   "size": [
+    642,
+    84
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    189,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Далее",
+   "fontSize": 22,
+   "size": [
+    69,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "ответ3": [
+  {
+   "type": "FRAME",
+   "name": "ответ3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Ну, если проверили толщину льда, то можно, наверное.",
+   "img": null,
+   "chars": "Ну, если проверили толщину льда, то можно, наверное.",
+   "fontSize": 28,
+   "size": [
+    721,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    154,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли кататься на коньках по замёрзшему озеру в лесу?",
+   "img": null,
+   "chars": "Можно ли кататься на коньках по замёрзшему озеру в лесу?",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "bf79244ec51f31cedf0c814e3bde29d7924d032f",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    1200,
+    676
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Если не проверили — нельзя.",
+   "img": null,
+   "chars": "Если не проверили — нельзя.",
+   "fontSize": 35,
+   "size": [
+    618,
+    42
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    189,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Далее",
+   "fontSize": 22,
+   "size": [
+    69,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "ответ4": [
+  {
+   "type": "FRAME",
+   "name": "ответ4",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Прикольно, ха-ха!",
+   "img": null,
+   "chars": "Прикольно, ха-ха!",
+   "fontSize": 28,
+   "size": [
+    233,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    276,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли прицепить ледянку к машине, чтобы прокатиться с ветерком по заснеженной дороге?",
+   "img": null,
+   "chars": "Можно ли прицепить ледянку к машине, чтобы прокатиться с ветерком по заснеженной дороге?",
+   "fontSize": 28,
+   "size": [
+    815,
+    66
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "7e27b094568a5bdfcb0900cc81cb03752e44ba95",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    944,
+    532
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильно!: вы замедляете машины, а также можете получить травму.",
+   "img": null,
+   "chars": "Правильно!: вы замедляете машины,\nа также можете получить травму.",
+   "fontSize": 35,
+   "size": [
+    771,
+    84
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    189,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Далее",
+   "fontSize": 22,
+   "size": [
+    69,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "ответ5": [
+  {
+   "type": "FRAME",
+   "name": "ответ5",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Да я быстрый и маленький, мало вешу",
+   "img": null,
+   "chars": "Да я быстрый и маленький, мало вешу",
+   "fontSize": 28,
+   "size": [
+    500,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Rectangle 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    574,
+    2
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    100
+   ],
+   "radius": 26,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Нет, нельзя",
+   "img": null,
+   "chars": "Нет, нельзя",
+   "fontSize": 28,
+   "size": [
+    148,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Можно ли выйти на первый тонкий лёд на речке?",
+   "img": null,
+   "chars": "Можно ли выйти на первый тонкий лёд на речке?",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": ">",
+   "img": null,
+   "chars": ">",
+   "fontSize": 46,
+   "size": [
+    20,
+    55
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "FRAME",
+   "name": "Frame 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    908,
+    412
+   ],
+   "radius": 45,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "image 1",
+   "img": "bf79244ec51f31cedf0c814e3bde29d7924d032f",
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    944,
+    532
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильно!: лёд под вами может треснуть, и вы можете утонуть.",
+   "img": null,
+   "chars": "Правильно!: лёд под вами может\nтреснуть, и вы можете утонуть.",
+   "fontSize": 35,
+   "size": [
+    692,
+    84
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    189,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Завершить",
+   "fontSize": 22,
+   "size": [
+    119,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "итог1": [
+  {
+   "type": "FRAME",
+   "name": "итог1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы прошли тест на",
+   "img": null,
+   "chars": "Вы прошли тест на",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "20 %",
+   "img": null,
+   "chars": "20 %",
+   "fontSize": 28,
+   "size": [
+    65,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы ответили правильно только на 1 вопрос...",
+   "img": null,
+   "chars": "Вы ответили правильно только на 1 вопрос...",
+   "fontSize": 28,
+   "size": [
+    578,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильные и неправильные ответы",
+   "img": null,
+   "chars": "Правильных: 1  ·  Неправильных: 4",
+   "fontSize": 28,
+   "size": [
+    440,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    231,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Пройти заново",
+   "fontSize": 22,
+   "size": [
+    163,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "итог2": [
+  {
+   "type": "FRAME",
+   "name": "итог2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы прошли тест на",
+   "img": null,
+   "chars": "Вы прошли тест на",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "40 %",
+   "img": null,
+   "chars": "40 %",
+   "fontSize": 28,
+   "size": [
+    66,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы ответили правильно только на 2 вопроса...",
+   "img": null,
+   "chars": "Вы ответили правильно только на 2 вопроса...",
+   "fontSize": 28,
+   "size": [
+    597,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильные и неправильные ответы",
+   "img": null,
+   "chars": "Правильных: 2  ·  Неправильных: 3",
+   "fontSize": 28,
+   "size": [
+    444,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    231,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Пройти заново",
+   "fontSize": 22,
+   "size": [
+    163,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "итог3": [
+  {
+   "type": "FRAME",
+   "name": "итог3",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы прошли тест на",
+   "img": null,
+   "chars": "Вы прошли тест на",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "60 %",
+   "img": null,
+   "chars": "60 %",
+   "fontSize": 28,
+   "size": [
+    67,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы ответили правильно на 3 вопроса.",
+   "img": null,
+   "chars": "Вы ответили правильно на 3 вопроса.",
+   "fontSize": 28,
+   "size": [
+    491,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильные и неправильные ответы",
+   "img": null,
+   "chars": "Правильных: 3  ·  Неправильных: 2",
+   "fontSize": 28,
+   "size": [
+    444,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    231,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Пройти заново",
+   "fontSize": 22,
+   "size": [
+    163,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "итог4": [
+  {
+   "type": "FRAME",
+   "name": "итог4",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы прошли тест на",
+   "img": null,
+   "chars": "Вы прошли тест на",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 1",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "80 %",
+   "img": null,
+   "chars": "80 %",
+   "fontSize": 28,
+   "size": [
+    66,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы ошиблись только в одном вопросе.",
+   "img": null,
+   "chars": "Вы ошиблись только в одном вопросе.",
+   "fontSize": 28,
+   "size": [
+    502,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильные и неправильные ответы",
+   "img": null,
+   "chars": "Правильных: 4  ·  Неправильных: 1",
+   "fontSize": 28,
+   "size": [
+    440,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    231,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Пройти заново",
+   "fontSize": 22,
+   "size": [
+    163,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "итог5": [
+  {
+   "type": "FRAME",
+   "name": "итог5",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы прошли тест на",
+   "img": null,
+   "chars": "Вы прошли тест на",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "100 %",
+   "img": null,
+   "chars": "100 %",
+   "fontSize": 28,
+   "size": [
+    79,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы не ошиблись совсем!",
+   "img": null,
+   "chars": "Вы не ошиблись совсем!",
+   "fontSize": 28,
+   "size": [
+    322,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильные и неправильные ответы",
+   "img": null,
+   "chars": "Правильных: 5  ·  Неправильных: 0",
+   "fontSize": 28,
+   "size": [
+    445,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    231,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Пройти заново",
+   "fontSize": 22,
+   "size": [
+    163,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ],
+ "итог0": [
+  {
+   "type": "FRAME",
+   "name": "итог0",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    951,
+    844
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы прошли тест на",
+   "img": null,
+   "chars": "Вы прошли тест на",
+   "fontSize": 28,
+   "size": [
+    815,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ELLIPSE",
+   "name": "Ellipse 2",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    432,
+    432
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "0 %",
+   "img": null,
+   "chars": "0 %",
+   "fontSize": 28,
+   "size": [
+    48,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Вы не ответили правильно ни на один вопрос.",
+   "img": null,
+   "chars": "Вы не ответили правильно ни на один вопрос.",
+   "fontSize": 28,
+   "size": [
+    598,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Правильные и неправильные ответы",
+   "img": null,
+   "chars": "Правильных: 0  ·  Неправильных: 5",
+   "fontSize": 28,
+   "size": [
+    445,
+    33
+   ],
+   "radius": null,
+   "fillColors": []
+  },
+  {
+   "type": "ROUNDED_RECTANGLE",
+   "name": "Фон кнопки · Завершить",
+   "img": null,
+   "chars": null,
+   "fontSize": null,
+   "size": [
+    231,
+    61
+   ],
+   "radius": 18,
+   "fillColors": []
+  },
+  {
+   "type": "TEXT",
+   "name": "Кнопка · Завершить",
+   "img": null,
+   "chars": "Пройти заново",
+   "fontSize": 22,
+   "size": [
+    163,
+    26
+   ],
+   "radius": null,
+   "fillColors": []
+  }
+ ]
+}
